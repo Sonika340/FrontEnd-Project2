@@ -1,0 +1,61 @@
+.box{
+    height:100px;
+    width:200px;
+    background-color: red;
+    animation: scroll 1s infinite alternate linear ;
+}
+h1{
+    text-align: center;
+    animation: blinktext .1s infinite alternate linear;
+}
+@keyframes scroll{
+    from{
+        transform: translateX(0px);
+
+    }to{
+        transform: translateX(400px);
+    }
+}
+@keyframes blinktext{
+    from{
+        opacity: 1;
+    }
+    to{
+        opacity: 0;
+    }
+}
+.triangle{
+    height:0px;
+    width: 0px;
+    
+    border-top: 50px solid transparent;
+    border-bottom: 50px solid transparent;
+    border-left:50px solid transparent;
+    border-right: 50px solid green;
+    animation: spin .5s infinite  linear;
+}
+ @keyframes spin{
+     from{
+         transform: rotate(0deg);
+          }
+     to{
+         transform: rotate(360deg);
+     }
+    
+}
+
+.box1{
+    height:100px;
+    width:100px;
+    background: linear-gradient(red,yellow);
+    border-radius: 50% ;
+    padding: 1rem;
+    margin: 1rem auto ;
+    animation: spin .5s infinite ease;
+    }
+.box2{
+    height:100px;
+    width:100px;
+    border-radius: 50% ;
+    background-color: white;
+}

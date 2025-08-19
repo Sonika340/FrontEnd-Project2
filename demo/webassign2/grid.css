@@ -1,0 +1,15 @@
+.container{
+    background:aqua;
+    display:flex;
+    row-gap:2rem;
+    height:50vh;
+    align-items:center;
+    justify-content:space-evenly;
+    grid-template-columns:auto auto auto;
+    padding:10px;
+    margin:10px;
+}
+.box1,.box2,.box3,.box4,.box5,.box6{
+    height:100px;
+    width:100px;
+}
